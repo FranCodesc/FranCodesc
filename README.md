@@ -1,14 +1,15 @@
 # Ciao, sono Francesco
 
-Ingegnere informatico al termine del Master in AI e Agenti AI per il Business (Università Marconi / Start2Impact).
-Sviluppo applicazioni full-stack e agenti AI integrati in backend reali. Vivo in provincia di Mantova (Italia) e cerco una prima esperienza in un team di sviluppo.
+Sviluppatore full-stack junior, laureato in Ingegneria Informatica, con un Master in AI e Agenti AI per il Business (Università Marconi).
+Sviluppo applicazioni full-stack e agenti AI integrati in backend reali. Vivo in provincia di Mantova e cerco una prima esperienza in un team di sviluppo.
 
-**Stack:** Node.js · Express · React · TypeScript · SQL · Docker · GitHub Actions · Python · LangChain/LangGraph
+**Stack:** Node.js · Express · React · TypeScript · SQL · Docker · GitHub Actions · Python · LangChain/LangGraph · C#
 
 ## Progetti in evidenza
 
 | Progetto | Cosa mostra |
 | --- | --- |
+| [scoutedge-analytics](https://github.com/FranCodesc/scoutedge-analytics) | Progetto finale del master: agente AI a microservizi (React, Node.js, FastAPI, ChromaDB) che sceglie tra RAG e analisi dati, 479 test in CI, deploy Docker |
 | [nyt-clone-devops](https://github.com/FranCodesc/nyt-clone-devops) | React + Express, Docker, pipeline CI/CD con deploy solo se i controlli passano |
 | [LookBook-swap-MVP](https://github.com/FranCodesc/LookBook-swap-MVP) | API REST JSON con Node.js, Express 5 e MongoDB |
 | [pof-chatbot](https://github.com/FranCodesc/pof-chatbot) | Chatbot con RAG come tool di function calling, storico su SQLite |
@@ -18,8 +19,8 @@ Sviluppo applicazioni full-stack e agenti AI integrati in backend reali. Vivo in
 
 ## Ora sto lavorando a
 
-ScoutEdge Analytics, il progetto finale del master: un agente AI a microservizi (React, Node.js, FastAPI, ChromaDB) che decide da solo se rispondere con la RAG o analizzare i dati con pandas.
+DocIntake, un gestionale in C# per fatture e DDT con estrazione dei dati tramite AI.
 
 ## Contatti
 
-[LinkedIn](https://www.linkedin.com/in/benassifrancesco) 
+[LinkedIn](https://www.linkedin.com/in/benassifrancesco)
